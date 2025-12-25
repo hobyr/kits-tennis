@@ -1,0 +1,138 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+
+  margin: 0;
+  padding: 0;
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+img {
+  display: block;
+  width: 100%;
+}
+
+header,
+section {
+  max-width: 1440px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+
+header img {
+  width: 50%;
+  margin-inline: auto;
+}
+
+h1 {
+  font-size: clamp(1.5rem, 0.071rem + 3.81vw, 3.5rem);
+}
+
+h2 {
+  font-size: clamp(1.2rem, -0.229rem + 3.81vw, 3.2rem);
+}
+
+.section-title {
+  text-align: center;
+}
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.instructors {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.instructor-card {
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  overflow: hidden;
+  border-radius: .5rem;
+  box-shadow: 0px 3px 6px 0px hsl(0deg, 0%, 85%);
+}
+
+.instructor-profile {
+  object-fit: cover;
+}
+
+.concept-wrapper {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+}
+
+.concept-card {
+  background-color: beige;
+  padding: 2rem;
+  border-radius: 1rem;
+}
+
+.grid-3-wrapper {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+.offer-card {
+  height: 600px;
+  padding-inline: 1.5rem;
+  border-radius: .5rem;
+  position: relative;
+  overflow: hidden;
+  color: white;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.6) 30%, transparent 70%);
+}
+
+.offer-card-bg {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+}
+
+.benefits-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+.benefit-card {
+  max-width: 400px;
+}
+
+footer {
+  background-color: black;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 3rem;
+  margin-top: 4rem;
+}
+
+
+@media (max-width: 600px) {
+  .grid-3-wrapper,
+  .concept-wrapper {
+    display: block;
+  }
+
+  .concept-card {
+    margin-bottom: 1.5rem;
+  }
+}
